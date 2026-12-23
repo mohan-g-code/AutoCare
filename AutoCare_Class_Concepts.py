@@ -3,15 +3,12 @@
 # Python for Computational Problem Solving - PES University
 #
 # TEAM DIVISION
-# PERSON 1 : VEHICLE MANAGEMENT
-# PERSON 2 : SERVICE MANAGEMENT
-# PERSON 3 : SERVICE ANALYTICS
-# PERSON 4 : FILE HANDLING, BILLING AND REPORTS
+# MOHAN : VEHICLE MANAGEMENT
+# NAVYA: SERVICE MANAGEMENT
+# NANDKISHORE  : SERVICE ANALYTICS
+# MOHITHH: FILE HANDLING, BILLING AND REPORTS
 #
-# Concepts used:
-# input(), print(), variables, if-elif-else, loops,
-# functions, lists, dictionaries, strings, CSV and JSON.
-# ============================================================
+
 
 import csv
 import json
